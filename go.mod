@@ -252,3 +252,5 @@ require (
 	pgregory.net/rapid v1.2.0 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace golang.org/x/crypto v0.46.0 => patch.socket.dev/gopatch/8bf80228-988f-425a-a316-0355528e771f v0.46.0-socketpatch.1
